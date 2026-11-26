@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Helper/Helper.csproj" Id="edcdc447-44c5-4511-8e54-a6a18d977f78" />
+  <Project Path="Demo.csproj" />
+</Solution>
